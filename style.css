@@ -145,3 +145,9 @@ font[style] { background: none !important; box-shadow: none !important; }
 .sched td.time { white-space: nowrap; }
 .photo.blank { display: grid; place-items: end center; overflow: hidden; color: #d9b8ba; background: #f6eced; }
 .person .talk:only-of-type { color: var(--grey); }
+.g5 { grid-template-columns: repeat(5, 1fr); }
+.g5 .card.person { padding-left: 16px; padding-right: 16px; }
+.g5 .photo { width: 120px; height: 120px; }
+@media (max-width: 1000px) { .g5 { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .g5 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 440px) { .g5 { grid-template-columns: 1fr; } }
