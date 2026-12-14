@@ -30,6 +30,30 @@
         <li><a href="#organizers">Organizers</a></li>
         <li><a href="#registration">Registration</a></li>
       </ul>
+      <label class="lang notranslate" translate="no">
+        <span class="sr-only">Language</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+        <select id="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="am">አማርኛ (Amharic)</option>
+          <option value="ar">العربية (Arabic)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="zh-CN">中文 (Chinese)</option>
+          <option value="fr">Français (French)</option>
+          <option value="ha">Hausa</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="ne">नेपाली (Nepali)</option>
+          <option value="pt">Português (Portuguese)</option>
+          <option value="es">Español (Spanish)</option>
+          <option value="sw">Kiswahili (Swahili)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="tl">Filipino</option>
+          <option value="ur">اردو (Urdu)</option>
+          <option value="vi">Tiếng Việt (Vietnamese)</option>
+          <option value="yo">Yorùbá (Yoruba)</option>
+        </select>
+      </label>
     </nav>
   </div>
 </header>
@@ -144,7 +168,7 @@
 <section id="call">
   <div class="wrap">
     <h2 class="title center">Call for Abstracts</h2>
-    <div class="card vision">MIRAI invites 2-page non-archival abstracts on MI for AI alignment, with <em>multilingual MI</em> as a featured theme. Each abstract receives two light-touch reviews that focus on clarity and potential rather than novelty or English fluency. The call is also posted in Hindi, Urdu, Arabic, and Spanish.</div>
+    <div class="card vision">MIRAI invites 2-page non-archival abstracts on MI for AI alignment, with <em>multilingual MI</em> as a featured theme. Each abstract receives two light-touch reviews that focus on clarity and potential rather than novelty or English fluency.</div>
     <div class="card">
       <h3>Topics</h3>
       <p>Any work on MI for AI alignment is welcome. Examples include refusal and jailbreak mechanisms, safety behavior across languages, steering and its limits, and MI with small open-weight models.</p>
@@ -209,5 +233,19 @@
     <p>Hosted by the <a href="https://socialnlpresearchlab.github.io/">SocialNLP Research Lab</a>, Macquarie University. Part of the <a href="https://aaai.org/conference/aaai/aaai-27/">41st AAAI Conference on Artificial Intelligence</a>, Montréal, Canada, February 16–23, 2027.</p>
   </div>
 </footer>
+<script>
+(function () {
+  var sel = document.getElementById('lang-select');
+  var home = 'https://socialnlpresearchlab.github.io/mirai-aaai27/';
+  var proxy = 'https://socialnlpresearchlab-github-io.translate.goog/mirai-aaai27/';
+  var current = new URLSearchParams(location.search).get('_x_tr_tl');
+  if (current) sel.value = current;
+  sel.addEventListener('change', function () {
+    var v = sel.value;
+    location.href = v === 'en' ? home + location.hash
+      : proxy + '?_x_tr_sl=en&_x_tr_tl=' + encodeURIComponent(v) + '&_x_tr_hl=' + encodeURIComponent(v) + '&_x_tr_pto=wapp' + location.hash;
+  });
+})();
+</script>
 </body>
 </html>
