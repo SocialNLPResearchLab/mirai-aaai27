@@ -143,3 +143,5 @@ font[style] { background: none !important; box-shadow: none !important; }
 .sched tr.total td { font-weight: 700; color: var(--ink-strong); border-top: 2px solid var(--line); }
 .sched .dur { font-weight: 400; color: var(--grey); white-space: nowrap; }
 .sched td.time { white-space: nowrap; }
+.photo.blank { display: grid; place-items: end center; overflow: hidden; color: #d9b8ba; background: #f6eced; }
+.person .talk:only-of-type { color: var(--grey); }
