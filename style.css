@@ -128,3 +128,4 @@ footer p { margin: 4px 0; }
 em { color: var(--crimson); }
 strong, b { color: var(--ink-strong); }
 .btn em, .sched thead em { color: inherit; }
+.sched .tba { color: var(--grey); }
