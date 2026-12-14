@@ -8,10 +8,10 @@
 <meta property="og:title" content="MIRAI @ AAAI-27">
 <meta property="og:description" content="Mechanistic Interpretability for Robust AI Alignment. A community activity for early-career researchers at under-resourced institutions in the Global South.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23181818'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23d4473d' font-family='sans-serif' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c1272d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,16 +19,16 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">MIRAI<span>@ AAAI-27</span></a>
+    <a class="brand" href="#top">MIRAI <span>@ AAAI-27</span></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#about">About</a></li>
-        <li><a href="#programme">Programme</a></li>
-        <li><a href="#keynotes">Keynotes</a></li>
+        <li><a href="#dates">Dates</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
         <li><a href="#call">Call for abstracts</a></li>
         <li><a href="#mentoring">Mentoring</a></li>
-        <li><a href="#chairs">Chairs</a></li>
-        <li><a href="#support">Travel and access</a></li>
+        <li><a href="#organizers">Organizers</a></li>
       </ul>
     </nav>
   </div>
@@ -37,133 +37,144 @@
 <main id="main">
 <div class="hero" id="top">
   <div class="wrap">
-    <p class="eyebrow">AAAI-27 Community Activity</p>
-    <h1>MIRAI</h1>
+    <span class="badge">AAAI-27 Community Activity</span>
+    <h1>MIRAI<span class="kanji" lang="ja">未来</span></h1>
     <h2>Mechanistic Interpretability for Robust AI Alignment</h2>
     <p class="sub">A Community Activity for Early-Career Researchers at Under-Resourced Institutions in the Global South</p>
-    <ul class="meta">
-      <li>Montréal, Canada</li>
-      <li>Half day, in person</li>
-      <li>During the AAAI-27 main conference (date and room to be announced)</li>
-    </ul>
-    <a class="btn" href="#call">Read the call for abstracts</a>
-    <a class="btn ghost" href="#register">Join as a participant</a>
+    <p class="venue"><strong>AAAI-27</strong> · Montréal, Canada · <span class="tba">Half day, date and room to be announced</span></p>
+    <div class="actions">
+      <a class="btn" href="#call">Read the call for abstracts</a>
+      <a class="btn outline" href="#register">Join as a participant</a>
+    </div>
   </div>
 </div>
 
 <section id="about">
   <div class="wrap">
-    <h3 class="title">About MIRAI</h3>
-    <p class="lead">MIRAI (Japanese for <em>future</em>) is a half-day, in-person community activity at AAAI-27. Mechanistic Interpretability (MI) research for AI alignment is concentrated in a few well-resourced labs in North America and Europe. MIRAI opens this research area to one <em>focus community</em>.</p>
+    <h2 class="title center">About MIRAI</h2>
+    <div class="card vision">
+      MIRAI (Japanese for <em>future</em>) is a half-day, in-person community activity at AAAI-27. Mechanistic Interpretability (MI) research for AI alignment is concentrated in a few well-resourced labs in North America and Europe. MIRAI opens this research area to early-career researchers at under-resourced institutions in the Global South, the <em>focus community</em>.
+    </div>
 
-    <div class="grid g2" style="margin-top:24px">
+    <div class="grid g2">
       <div class="card">
-        <h4>Who MIRAI serves</h4>
+        <h3>Who MIRAI serves</h3>
         <p>The <em>focus community</em> is early-career researchers (PhD students, postdocs, and faculty within five years of their PhD) at under-resourced institutions in the Global South, meaning universities in low- and middle-income economies (World Bank classification) in Africa, South and Southeast Asia, Latin America, and the Arab world. Many of them work in languages other than English.</p>
       </div>
       <div class="card">
-        <h4>Why now</h4>
+        <h3>Why now</h3>
         <p>In 2026, MI traced jailbreaks to a competition between continuation and refusal mechanisms and identified a sparse set of neurons that carries safety behavior across languages. Yet locating a mechanism does not guarantee reliable control, so the field needs more researchers who test MI for AI alignment in the languages that the <em>focus community</em> knows best. Much of this research runs on small open-weight models with free tools.</p>
-      </div>
-    </div>
-
-    <h4 class="subhead">Four barriers, and how MIRAI addresses them</h4>
-    <div class="grid g4">
-      <div class="card barrier">
-        <div class="code">B1</div><h4>Mentorship</h4>
-        <p>Few or no MI researchers work at their institutions.</p>
-        <p class="tags"><span class="tag">Keynotes</span><span class="tag">Mentoring roundtables</span><span class="tag">MIRAI circles</span></p>
-      </div>
-      <div class="card barrier">
-        <div class="code">B2</div><h4>Compute</h4>
-        <p>Their institutions lack the large-scale compute that MI is widely assumed to need.</p>
-        <p class="tags"><span class="tag">Mentoring roundtables</span></p>
-      </div>
-      <div class="card barrier">
-        <div class="code">B3</div><h4>Language</h4>
-        <p>MI research is English-centric, even though safety behavior is weaker in low-resource languages.</p>
-        <p class="tags"><span class="tag">Keynotes</span><span class="tag">Contributed talks</span><span class="tag">Panel</span><span class="tag">Mentoring roundtables</span></p>
-      </div>
-      <div class="card barrier">
-        <div class="code">B4</div><h4>Access</h4>
-        <p>Limited travel funding, visa delays, and few networks keep them away from AAAI.</p>
-        <p class="tags"><span class="tag">Contributed talks</span><span class="tag">Panel</span><span class="tag">MIRAI circles</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="programme" class="alt">
+<section class="soft">
   <div class="wrap">
-    <h3 class="title">Programme</h3>
-    <p class="lead">MIRAI is a half-day (4-hour) activity during the main conference. Times are in Montréal local time (EST).</p>
-    <div class="table-scroll"><table class="sched">
-      <caption>Half-day schedule</caption>
-      <thead><tr><th scope="col">Time</th><th scope="col">Session</th></tr></thead>
-      <tbody>
-        <tr><td class="time">8:30–9:20</td><td>Opening remarks and keynote by Shamsuddeen Hassan Muhammad</td></tr>
-        <tr><td class="time">9:20–10:05</td><td>Contributed talks from the open call</td></tr>
-        <tr class="break"><td class="time">10:05–10:35</td><td>Coffee break and poster session</td></tr>
-        <tr><td class="time">10:35–11:15</td><td>Keynote by Roy Ka-Wei Lee</td></tr>
-        <tr><td class="time">11:15–11:50</td><td>Panel on broadening participation in MI</td></tr>
-        <tr><td class="time">11:50–12:30</td><td>Mentoring roundtables and <em>MIRAI circles</em></td></tr>
-      </tbody>
-    </table></div>
-    <div class="grid g2" style="margin-top:24px">
+    <h2 class="title center">Four barriers, and how MIRAI addresses them</h2>
+    <div class="grid g4">
+      <div class="card barrier">
+        <span class="code">B1</span><h3>Mentorship</h3>
+        <p>Few or no MI researchers work at their institutions.</p>
+        <p class="addressed"><strong>Addressed by</strong> keynotes, mentoring roundtables, and <em>MIRAI circles</em>.</p>
+      </div>
+      <div class="card barrier">
+        <span class="code">B2</span><h3>Compute</h3>
+        <p>Their institutions lack the large-scale compute that MI is widely assumed to need.</p>
+        <p class="addressed"><strong>Addressed by</strong> mentoring roundtables on research with limited compute.</p>
+      </div>
+      <div class="card barrier">
+        <span class="code">B3</span><h3>Language</h3>
+        <p>MI research is English-centric, even though safety behavior is weaker in low-resource languages.</p>
+        <p class="addressed"><strong>Addressed by</strong> keynotes, contributed talks, the panel, and mentoring roundtables.</p>
+      </div>
+      <div class="card barrier">
+        <span class="code">B4</span><h3>Access</h3>
+        <p>Limited travel funding, visa delays, and few networks keep them away from AAAI.</p>
+        <p class="addressed"><strong>Addressed by</strong> contributed talks, the panel, and <em>MIRAI circles</em>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dates">
+  <div class="wrap">
+    <h2 class="title center">Important dates</h2>
+    <div class="table-wrap">
+      <table class="dates">
+        <tbody>
+          <tr><td>Open call released</td><td class="tba">To be announced</td></tr>
+          <tr><td>Abstracts due</td><td>Two weeks after release</td></tr>
+          <tr><td>Notifications</td><td>January 8, 2027</td></tr>
+          <tr><td>MIRAI at AAAI-27, Montréal</td><td class="tba">To be announced</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="speakers" class="soft keynotes">
+  <div class="wrap">
+    <h2 class="title center">Keynote speakers</h2>
+    <div class="people">
+      <div class="person">
+        <img class="photo" src="https://shmuhammadd.github.io/assets/img/mypic.png" alt="Portrait of Shamsuddeen Hassan Muhammad">
+        <h3><a href="https://shmuhammadd.github.io/">Dr. Shamsuddeen Hassan Muhammad</a></h3>
+        <p class="aff">Imperial College London and Bayero University Kano<br>Founder of the Arewa Data Science Academy</p>
+        <p class="talk"><em>Harmful</em> prompts in low-resource African languages keep little of the English refusal signal, so safety behavior learned in English does not transfer.</p>
+      </div>
+      <div class="person">
+        <div class="photo initials" aria-hidden="true">RL</div>
+        <h3><a href="https://www.roylee.sg/">Dr. Roy Ka-Wei Lee</a></h3>
+        <p class="aff">University of British Columbia Okanagan</p>
+        <p class="talk">Culturally aware AI alignment, setting out the failures across cultures that MI must explain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <h2 class="title center">Schedule</h2>
+    <p class="lead center">A half-day (4-hour) programme during the main conference. Times are in Montréal local time (EST).</p>
+    <div class="table-wrap">
+      <table class="sched">
+        <thead><tr><th scope="col">Time</th><th scope="col">Session</th></tr></thead>
+        <tbody>
+          <tr><td class="time">8:30–9:20</td><td>Opening remarks and keynote by Shamsuddeen Hassan Muhammad</td></tr>
+          <tr><td class="time">9:20–10:05</td><td>Contributed talks from the open call</td></tr>
+          <tr class="break"><td class="time">10:05–10:35</td><td>Coffee break and poster session</td></tr>
+          <tr><td class="time">10:35–11:15</td><td>Keynote by Roy Ka-Wei Lee</td></tr>
+          <tr><td class="time">11:15–11:50</td><td>Panel on broadening participation in MI</td></tr>
+          <tr><td class="time">11:50–12:30</td><td>Mentoring roundtables and <em>MIRAI circles</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g2">
       <div class="card">
-        <h4>Panel</h4>
+        <h3>Panel</h3>
         <p>The panel brings together the keynote speakers, a chair, and a PhD student from the <em>focus community</em> selected from the contributed talks. It takes anonymous questions on cards so that non-native English speakers are heard.</p>
       </div>
       <div class="card">
-        <h4>Posters and contributed talks</h4>
+        <h3>Posters and contributed talks</h3>
         <p>Accepted abstracts appear as posters during the coffee break and as contributed talks. At least half of the contributed talks are reserved for presenters from the <em>focus community</em>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="keynotes">
+<section id="call" class="soft">
   <div class="wrap">
-    <h3 class="title">Keynotes</h3>
-    <div class="grid g2" style="margin-top:24px">
-      <div class="card person">
-        <div class="avatar" aria-hidden="true">SM</div>
-        <div>
-          <h4><a href="https://shmuhammadd.github.io/">Dr. Shamsuddeen Hassan Muhammad</a></h4>
-          <p class="role">Imperial College London and Bayero University Kano. Founder of the Arewa Data Science Academy.</p>
-          <p><em>Harmful</em> prompts in low-resource African languages keep little of the English refusal signal, so safety behavior learned in English does not transfer.</p>
-        </div>
-      </div>
-      <div class="card person">
-        <div class="avatar" aria-hidden="true">RL</div>
-        <div>
-          <h4><a href="https://www.roylee.sg/">Dr. Roy Ka-Wei Lee</a></h4>
-          <p class="role">University of British Columbia Okanagan</p>
-          <p>Culturally aware AI alignment, setting out the failures across cultures that MI must explain.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="call" class="alt">
-  <div class="wrap">
-    <h3 class="title">Call for abstracts</h3>
-    <p class="lead">MIRAI invites 2-page non-archival abstracts on MI for AI alignment, with <em>multilingual MI</em> as a featured theme. Each abstract receives two light-touch reviews that focus on clarity and potential rather than novelty or English fluency. The call is also posted in Hindi, Urdu, Arabic, and Spanish.</p>
-
-    <div class="grid g2" style="margin-top:24px">
+    <h2 class="title center">Call for abstracts</h2>
+    <p class="lead center">MIRAI invites 2-page non-archival abstracts on MI for AI alignment, with <em>multilingual MI</em> as a featured theme. Each abstract receives two light-touch reviews that focus on clarity and potential rather than novelty or English fluency. The call is also posted in Hindi, Urdu, Arabic, and Spanish.</p>
+    <div class="grid g2">
       <div class="card">
-        <h4>Important dates</h4>
-        <ul class="dates">
-          <li><strong>Open call released</strong><span class="tba">To be announced</span></li>
-          <li><strong>Abstracts due</strong><span>Two weeks after release</span></li>
-          <li><strong>Notifications</strong><span>January 8, 2027</span></li>
-          <li><strong>MIRAI at AAAI-27</strong><span class="tba">Date to be announced</span></li>
-        </ul>
-        <p style="margin-top:16px"><span class="btn disabled" aria-disabled="true">Submission opens with the call</span></p>
+        <h3>Topics</h3>
+        <p>Any work on MI for AI alignment is welcome. Examples include refusal and jailbreak mechanisms, safety behavior across languages, steering and its limits, and MI with small open-weight models.</p>
+        <p style="margin-top:20px"><span class="btn disabled" aria-disabled="true">Submission opens with the call</span></p>
       </div>
       <div class="card">
-        <h4>Inclusion commitments</h4>
+        <h3>Inclusion commitments</h3>
         <ol class="commit">
           <li>At least half of the contributed talks are reserved for presenters from the <em>focus community</em> (optional self-identification).</li>
           <li>Complimentary registrations go to presenters from the <em>focus community</em> who have no other funding.</li>
@@ -177,52 +188,43 @@
 
 <section id="mentoring">
   <div class="wrap">
-    <h3 class="title">Mentoring roundtables and <em>MIRAI circles</em></h3>
-    <div class="grid g2" style="margin-top:24px">
+    <h2 class="title center">Mentoring roundtables and <em>MIRAI circles</em></h2>
+    <div class="grid g2">
       <div class="card">
-        <h4>Mentoring roundtables</h4>
+        <h3>Mentoring roundtables</h3>
         <p>Each mentoring roundtable seats 6-8 participants and one mentor, an MI and AI alignment researcher matched by topic and language. Topics are research with limited compute, <em>multilingual MI</em>, career pathways, and writing a first AAAI paper. Some mentoring roundtables run in languages other than English (e.g., Hindi, Urdu, Arabic, Spanish).</p>
       </div>
       <div class="card">
-        <h4><em>MIRAI circles</em></h4>
+        <h3><em>MIRAI circles</em></h3>
         <p>After AAAI-27, each mentoring roundtable becomes a <em>MIRAI circle</em> that its mentor convenes online monthly for three months, so participants become lasting members of the MI and AAAI communities.</p>
       </div>
     </div>
-    <div class="card" id="register" style="margin-top:16px">
-      <h4>Pre-register to attend</h4>
+    <div class="card" id="register" style="margin-top:20px">
+      <h3>Join as a participant</h3>
       <p>MIRAI is open to all registered AAAI-27 participants, and no submission is needed to attend. An optional pre-registration form records your career stage, institution country, goals, and languages, so that we can match you with a mentor.</p>
-      <p><span class="btn disabled" aria-disabled="true">Pre-registration opens soon</span></p>
+      <p style="margin-top:20px"><span class="btn disabled" aria-disabled="true">Pre-registration opens soon</span></p>
     </div>
   </div>
 </section>
 
-<section id="chairs" class="alt">
+<section id="organizers" class="soft">
   <div class="wrap">
-    <h3 class="title">Chairs</h3>
-    <div class="grid g2" style="margin-top:24px">
-      <div class="card person">
-        <div class="avatar" aria-hidden="true">UN</div>
-        <div>
-          <h4>Dr. Usman Naseem</h4>
-          <p class="role">SocialNLP Lab, Macquarie University, Sydney, Australia</p>
-          <p>His research centers on MI for AI alignment. He co-authored an AAAI-26 Outstanding Paper and is an AAAI-27 New Faculty Highlights speaker.</p>
-        </div>
+    <h2 class="title center">Organizers</h2>
+    <div class="people">
+      <div class="person">
+        <img class="photo" src="https://socialnlpresearchlab.github.io/U1.png" alt="Portrait of Usman Naseem">
+        <h3>Dr. Usman Naseem</h3>
+        <p class="aff">SocialNLP Lab, Macquarie University, Sydney, Australia</p>
       </div>
-      <div class="card person">
-        <div class="avatar" aria-hidden="true">GK</div>
-        <div>
-          <h4>Gautam Siddharth Kashyap</h4>
-          <p class="role">SocialNLP Lab, Macquarie University, Sydney, Australia</p>
-          <p>PhD candidate and 2026 Google PhD Fellow, researching <em>Helpfulness</em>, <em>Harmlessness</em>, and <em>Honesty</em> (HHH) trade-offs in Large Language Models.</p>
-        </div>
+      <div class="person">
+        <img class="photo" src="https://socialnlpresearchlab.github.io/G.png" alt="Portrait of Gautam Siddharth Kashyap">
+        <h3>Gautam Siddharth Kashyap</h3>
+        <p class="aff">SocialNLP Lab, Macquarie University, Sydney, Australia</p>
       </div>
-      <div class="card person">
-        <div class="avatar" aria-hidden="true">HS</div>
-        <div>
-          <h4>Prof. Hassan Sajjad</h4>
-          <p class="role">Dalhousie University, Halifax, Canada, and New York University Abu Dhabi</p>
-          <p>Sexton Chair in AI and Director of the HyperMatrix Lab. His research focuses on MI for trustworthy AI.</p>
-        </div>
+      <div class="person">
+        <div class="photo initials" aria-hidden="true">HS</div>
+        <h3>Prof. Hassan Sajjad</h3>
+        <p class="aff">Dalhousie University, Halifax, Canada, and New York University Abu Dhabi</p>
       </div>
     </div>
   </div>
@@ -230,14 +232,14 @@
 
 <section id="support">
   <div class="wrap">
-    <h3 class="title">Travel and access</h3>
-    <div class="grid g2" style="margin-top:24px">
+    <h2 class="title center">Travel and access</h2>
+    <div class="grid g2">
       <div class="card">
-        <h4>Travel support</h4>
+        <h3>Travel support</h3>
         <p>We will seek small travel grants from the chairs' institutions. Students can also apply to the <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI-27</a> Student Scholar Volunteer Program.</p>
       </div>
       <div class="card">
-        <h4>Accessibility</h4>
+        <h3>Accessibility</h3>
         <p>The room is wheelchair-accessible, with round-table seating and a quiet seating area. Slides are shared in advance with alt-text, and talks show live captions.</p>
       </div>
     </div>
@@ -247,9 +249,9 @@
 
 <footer>
   <div class="wrap">
-    <p><strong>MIRAI @ AAAI-27</strong>, Mechanistic Interpretability for Robust AI Alignment.</p>
+    <p><strong>MIRAI @ AAAI-27</strong>, Mechanistic Interpretability for Robust AI Alignment</p>
     <p>Contact <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
-    <p>Part of the <a href="https://aaai.org/conference/aaai/aaai-27/">41st AAAI Conference on Artificial Intelligence</a>, Montréal, Canada, February 16–23, 2027.</p>
+    <p>Hosted by the <a href="https://socialnlpresearchlab.github.io/">SocialNLP Research Lab</a>, Macquarie University. Part of the <a href="https://aaai.org/conference/aaai/aaai-27/">41st AAAI Conference on Artificial Intelligence</a>, Montréal, Canada, February 16–23, 2027.</p>
   </div>
 </footer>
 </body>
