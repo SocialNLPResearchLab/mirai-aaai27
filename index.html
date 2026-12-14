@@ -262,19 +262,38 @@
     <p>Hosted by the <a href="https://socialnlpresearchlab.github.io/">SocialNLP Research Lab</a>, Macquarie University. Part of the <a href="https://aaai.org/conference/aaai/aaai-27/">41st AAAI Conference on Artificial Intelligence</a>, Montréal, Canada, February 16–23, 2027.</p>
   </div>
 </footer>
+<div id="google_translate_element" hidden></div>
 <script>
+function miraiTranslateInit() {
+  new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
+}
 (function () {
   var sel = document.getElementById('lang-select');
-  var home = 'https://socialnlpresearchlab.github.io/mirai-aaai27/';
-  var proxy = 'https://socialnlpresearchlab-github-io.translate.goog/mirai-aaai27/';
-  var current = new URLSearchParams(location.search).get('_x_tr_tl');
-  if (current) sel.value = current;
+  function clearGoogleCookie() {
+    var host = location.hostname;
+    ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+    });
+  }
+  function apply(v, tries) {
+    var combo = document.querySelector('.goog-te-combo');
+    if (!combo || !combo.options.length) {
+      if (tries < 75) setTimeout(function () { apply(v, tries + 1); }, 200);
+      return;
+    }
+    combo.value = v;
+    combo.dispatchEvent(new Event('change'));
+  }
+  // Always open in English; Google's saved cookie can leave a reloaded page half-translated.
+  clearGoogleCookie();
+  sel.value = 'en';
   sel.addEventListener('change', function () {
     var v = sel.value;
-    location.href = v === 'en' ? home + location.hash
-      : proxy + '?_x_tr_sl=en&_x_tr_tl=' + encodeURIComponent(v) + '&_x_tr_hl=' + encodeURIComponent(v) + '&_x_tr_pto=wapp' + location.hash;
+    if (v === 'en') { clearGoogleCookie(); location.reload(); return; }
+    apply(v, 0);
   });
 })();
 </script>
+<script src="https://translate.google.com/translate_a/element.js?cb=miraiTranslateInit"></script>
 </body>
 </html>
