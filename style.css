@@ -41,7 +41,6 @@ nav a:hover { color: var(--crimson); text-decoration: none; }
 .hero { text-align: center; padding: 88px 0 72px; background: radial-gradient(ellipse at top, var(--crimson-tint), #fff 70%); }
 .badge { display: inline-block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--crimson); border: 1px solid #f0c9cb; background: #fff; border-radius: 999px; padding: 4px 12px; }
 .hero h1 { font-size: 72px; line-height: 1; margin: 20px 0 12px; color: var(--crimson); font-weight: 800; letter-spacing: .04em; }
-.hero .kanji { font-size: 20px; color: var(--muted); font-weight: 400; margin-left: 8px; letter-spacing: 0; vertical-align: middle; }
 .hero h2 { font-size: 30px; line-height: 1.25; margin: 0 auto 12px; max-width: 760px; font-weight: 700; color: var(--ink-strong); }
 .hero .sub { font-size: 18px; max-width: 680px; margin: 0 auto; color: var(--muted); }
 .venue { margin: 28px 0 8px; font-size: 16px; color: var(--ink); }
