@@ -141,3 +141,5 @@ body { top: 0 !important; position: static !important; }
 font[style] { background: none !important; box-shadow: none !important; }
 .brand, nav a { white-space: nowrap; }
 .sched tr.total td { font-weight: 700; color: var(--ink-strong); border-top: 2px solid var(--line); }
+.sched .dur { font-weight: 400; color: var(--grey); white-space: nowrap; }
+.sched td.time { white-space: nowrap; }
