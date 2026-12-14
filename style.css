@@ -140,3 +140,4 @@ nav { display: flex; align-items: center; gap: 20px; }
 body { top: 0 !important; position: static !important; }
 font[style] { background: none !important; box-shadow: none !important; }
 .brand, nav a { white-space: nowrap; }
+.sched tr.total td { font-weight: 700; color: var(--ink-strong); border-top: 2px solid var(--line); }
